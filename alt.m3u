@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="1TV.ge" tvg-name="1 არხი" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="საერთო",1 არხი
 http://nue01-edge01.itdc.ge/gpb/mpegts
 #EXTINF:-1 tvg-id="2TV.ge" tvg-name="2 არხი" tvg-logo="https://i.imgur.com/VBmQCH7.png" group-title="საერთო",2 არხი
-https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.m3u8
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 tvg-id="ImediTV.ge" tvg-name="იმედი" tvg-logo="https://i.imgur.com/94hNy5D.png" group-title="საერთო",იმედი
 https://dvrfl05.tulix.tv/gin-imedi/index.m3u8
 #EXTINF:-1 tvg-id="Rustavi2.ge" tvg-name="რუსთავი 2" tvg-logo="https://i.imgur.com/pUowZUT.png" group-title="საერთო",რუსთავი 2
@@ -39,3 +39,5 @@ https://dvrfl05.tulix.tv/gin-adjara/index.m3u8
 http://video.rionitv.com:9090/hls/live/rioni.m3u8
 #EXTINF:-1 tvg-id="Ertsulovneba.ge" tvg-name="ერთსულოვნება" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="რელიგია",ერთსულოვნება
 https://stream.sstv.ge/live/sstv/playlist.m3u8
+#EXTINF:-1 tvg-id="RioniTV2.ge" tvg-name="რიონი 2" group-title="რეგიონული",რიონი 2
+https://video.rionitv.com/hls/live2/rioni2.m3u8
