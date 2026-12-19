@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1TV.ge" tvg-name="1 არხი" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="საერთო",1 არხი
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 tvg-id="2TV.ge" tvg-name="2 არხი" tvg-logo="https://i.imgur.com/VBmQCH7.png" group-title="საერთო",2 არხი
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 tvg-id="ImediTV.ge" tvg-name="იმედი" tvg-logo="https://i.imgur.com/94hNy5D.png" group-title="საერთო",იმედი
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-id="Rustavi2.ge" tvg-name="რუსთავი 2" tvg-logo="https://i.imgur.com/pUowZUT.png" group-title="საერთო",რუსთავი 2
+https://dvrfl05.tulix.tv/gin-rustavi2/index.m3u8
+#EXTINF:-1 tvg-id="TVPirveli.ge" tvg-name="ტვ პირველი" tvg-logo="https://i.imgur.com/cGHsM1x.png" group-title="საინფორმაციო",ტვ პირველი
+https://dvrfl05.tulix.tv/gin-tvpirveli/index.m3u8
+#EXTINF:-1 tvg-id="Formula.ge" tvg-name="ფორმულა" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="საინფორმაციო",ფორმულა
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-id="PalitraNews.ge" tvg-name="პალიტრანიუსი" tvg-logo="https://i.imgur.com/AqSRphj.png" group-title="საინფორმაციო",პალიტრანიუსი
+https://live.palitranews.ge/hls/palitratv/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsGeorgia.ge" tvg-name="ევრონიუს საქართველო" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="საინფორმაციო",ევრონიუს საქართველო
+https://live2.tvg.ge/eng/EURONEWSGEORGIA/playlist.m3u8
+#EXTINF:-1 tvg-id="PosTV.ge" tvg-name="პოს TV" tvg-logo="https://i.imgur.com/UOiXFEW.png" group-title="საინფორმაციო",პოს TV
+https://live.postv.media/stream/index.m3u8
+#EXTINF:-1 tvg-id="BMGTV.ge" tvg-name="BMG TV" group-title="ბიზნესი",BMG TV
+https://tv.nucast.tv/lb/ge/bmg/index.m3u8
+#EXTINF:-1 tvg-id="ObieqtiviTV.ge" tvg-name="ობიექტივი" tvg-logo="https://i.imgur.com/Kqc8H8X.png" group-title="საინფორმაციო",ობიექტივი
+https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8
+#EXTINF:-1 tvg-id="GDSTV.ge" tvg-name="GDS" tvg-logo="https://i.imgur.com/gv61tFf.png" group-title="გასართობი",GDS
+https://dvrfl05.tulix.tv/gin-gdstv/index.m3u8
+#EXTINF:-1 tvg-id="ComedyTV.ge" tvg-name="კომედი არხი" group-title="გასართობი",კომედი არხი
+http://31.146.5.178:8087/play/a00b/index.m3u8
+#EXTINF:-1 tvg-name="მარაო" tvg-logo="https://i.imgur.com/O6p3KzI.png" group-title="გასართობი",მარაო
+https://dvrfl05.tulix.tv/gin-marao/index.m3u8
+#EXTINF:-1 tvg-id="Maestro.ge" tvg-name="მაესტრო" tvg-logo="https://i.imgur.com/zNm8P83.jpg" group-title="საერთო",მაესტრო
+https://hls.t.stream-dns.net/hls/maestro_1/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Georgia" tvg-logo="https://i.imgur.com/ku9kLp8.png" group-title="მუსიკა",Music Box Georgia
+http://94.43.239.178:8080/CHANNEL470/BITRATE0/playlist.m3u8
+#EXTINF:-1 tvg-name="ენკი-ბენკი" tvg-logo="https://i.imgur.com/RJAT25i.jpg" group-title="საბავშვო",ენკი-ბენკი
+http://94.43.239.178:8080/CHANNEL678/BITRATE0/playlist.m3u8
+#EXTINF:-1 tvg-id="AjaraTV.ge" tvg-name="აჭარა TV" group-title="რეგიონული",აჭარა TV
+https://dvrfl05.tulix.tv/gin-adjara/index.m3u8
+#EXTINF:-1 tvg-id="RioniTV.ge" tvg-name="რიონი" group-title="რეგიონული",რიონი
+http://video.rionitv.com:9090/hls/live/rioni.m3u8
+#EXTINF:-1 tvg-id="Ertsulovneba.ge" tvg-name="ერთსულოვნება" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="რელიგია",ერთსულოვნება
+https://stream.sstv.ge/live/sstv/playlist.m3u8
